@@ -1,1 +1,1 @@
-def hello():\n    print('Hello World')\n\nif __name__ == '__main__':\n    hello()\n
+from fastapi import FastAPI\napp = FastAPI()\n\n@app.get('/users/{user_id}')\ndef get_user(user_id):\n    return {'user_id': user_id}\n
